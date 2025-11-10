@@ -1,0 +1,1151 @@
+<!DOCTYPE html>
+
+<html>
+  <head>
+  <meta charset='utf-8'>
+  <title>TestNG reports</title>
+
+    <link type="text/css" href="testng-reports1.css" rel="stylesheet" id="ultra" />
+    <link type="text/css" href="testng-reports.css" rel="stylesheet" id="retro" disabled="false"/>
+    <script type="text/javascript" src="jquery-3.6.0.min.js"></script>
+    <script type="text/javascript" src="testng-reports.js"></script>
+    <script type="text/javascript" src="https://www.google.com/jsapi"></script>
+    <script type='text/javascript'>
+      google.load('visualization', '1', {packages:['table']});
+      google.setOnLoadCallback(drawTable);
+      var suiteTableInitFunctions = new Array();
+      var suiteTableData = new Array();
+    </script>
+    <!--
+      <script type="text/javascript" src="jquery-ui/js/jquery-ui-1.8.16.custom.min.js"></script>
+     -->
+  </head>
+
+  <body>    <div class="top-banner-root">
+      <span class="top-banner-title-font">Test results</span>
+      <button id="button" class="button">Switch Retro Theme</button> <!-- button -->
+      <br/>
+      <span class="top-banner-font-1">1 suite</span>
+    </div> <!-- top-banner-root -->
+    <div class="navigator-root">
+      <div class="navigator-suite-header">
+        <span>All suites</span>
+        <a href="#" title="Collapse/expand all the suites" class="collapse-all-link">
+          <img src="collapseall.gif" class="collapse-all-icon">
+          </img> <!-- collapse-all-icon -->
+        </a> <!-- collapse-all-link -->
+      </div> <!-- navigator-suite-header -->
+      <div class="suite">
+        <div class="rounded-window">
+          <div class="suite-header light-rounded-window-top">
+            <a href="#" panel-name="suite-Petstore_Suite" class="navigator-link">
+              <span class="suite-name border-passed">Petstore Suite</span>
+            </a> <!-- navigator-link -->
+          </div> <!-- suite-header light-rounded-window-top -->
+          <div class="navigator-suite-content">
+            <div class="suite-section-title">
+              <span>Info</span>
+            </div> <!-- suite-section-title -->
+            <div class="suite-section-content">
+              <ul>
+                <li>
+                  <a href="#" panel-name="test-xml-Petstore_Suite" class="navigator-link ">
+                    <span>D:\Automation\api\src\test\resources\testng.xml</span>
+                  </a> <!-- navigator-link  -->
+                </li>
+                <li>
+                  <a href="#" panel-name="testlist-Petstore_Suite" class="navigator-link ">
+                    <span class="test-stats">1 test</span>
+                  </a> <!-- navigator-link  -->
+                </li>
+                <li>
+                  <a href="#" panel-name="group-Petstore_Suite" class="navigator-link ">
+                    <span>25 groups</span>
+                  </a> <!-- navigator-link  -->
+                </li>
+                <li>
+                  <a href="#" panel-name="times-Petstore_Suite" class="navigator-link ">
+                    <span>Times</span>
+                  </a> <!-- navigator-link  -->
+                </li>
+                <li>
+                  <a href="#" panel-name="reporter-Petstore_Suite" class="navigator-link ">
+                    <span>Reporter output</span>
+                  </a> <!-- navigator-link  -->
+                </li>
+                <li>
+                  <a href="#" panel-name="ignored-methods-Petstore_Suite" class="navigator-link ">
+                    <span>Ignored methods</span>
+                  </a> <!-- navigator-link  -->
+                </li>
+                <li>
+                  <a href="#" panel-name="chronological-Petstore_Suite" class="navigator-link ">
+                    <span>Chronological view</span>
+                  </a> <!-- navigator-link  -->
+                </li>
+              </ul>
+            </div> <!-- suite-section-content -->
+            <div class="result-section">
+              <div class="suite-section-title">
+                <span>Results</span>
+              </div> <!-- suite-section-title -->
+              <div class="suite-section-content">
+                <ul>
+                  <li>
+                    <span class="method-stats">24 methods,   24 passed</span>
+                  </li>
+                  <li>
+                    <span class="method-list-title passed">Passed methods</span>
+                    <span class="show-or-hide-methods passed">
+                      <a href="#" panel-name="suite-Petstore_Suite" class="hide-methods passed suite-Petstore_Suite"> (hide)</a> <!-- hide-methods passed suite-Petstore_Suite -->
+                      <a href="#" panel-name="suite-Petstore_Suite" class="show-methods passed suite-Petstore_Suite"> (show)</a> <!-- show-methods passed suite-Petstore_Suite -->
+                    </span>
+                    <div class="method-list-content passed suite-Petstore_Suite">
+                      <span>
+                        <img src="passed.png" width="3%"/>
+                        <a href="#" panel-name="suite-Petstore_Suite" title="com.petstore.api.tests.pet.AddNewPetTest" class="method navigator-link" hash-for-method="add_a_pet_with_all_valid_values">add_a_pet_with_all_valid_values</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="passed.png" width="3%"/>
+                        <a href="#" panel-name="suite-Petstore_Suite" title="com.petstore.api.tests.pet.AddNewPetTest" class="method navigator-link" hash-for-method="add_a_pet_with_multiple_photoUrls">add_a_pet_with_multiple_photoUrls</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="passed.png" width="3%"/>
+                        <a href="#" panel-name="suite-Petstore_Suite" title="com.petstore.api.tests.pet.AddNewPetTest" class="method navigator-link" hash-for-method="add_a_pet_with_required_fields_alone">add_a_pet_with_required_fields_alone</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="passed.png" width="3%"/>
+                        <a href="#" panel-name="suite-Petstore_Suite" title="com.petstore.api.tests.pet.AddNewPetTest" class="method navigator-link" hash-for-method="add_a_pet_with_status_pending">add_a_pet_with_status_pending</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="passed.png" width="3%"/>
+                        <a href="#" panel-name="suite-Petstore_Suite" title="com.petstore.api.tests.pet.AddNewPetTest" class="method navigator-link" hash-for-method="add_a_pet_with_status_sold">add_a_pet_with_status_sold</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="passed.png" width="3%"/>
+                        <a href="#" panel-name="suite-Petstore_Suite" title="com.petstore.api.tests.pet.DeletePetTest" class="method navigator-link" hash-for-method="delete_a_pet_by_providing_a_invalid_id">delete_a_pet_by_providing_a_invalid_id</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="passed.png" width="3%"/>
+                        <a href="#" panel-name="suite-Petstore_Suite" title="com.petstore.api.tests.pet.DeletePetTest" class="method navigator-link" hash-for-method="delete_a_pet_by_providing_a_valid_pet_id">delete_a_pet_by_providing_a_valid_pet_id</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="passed.png" width="3%"/>
+                        <a href="#" panel-name="suite-Petstore_Suite" title="com.petstore.api.tests.pet.GetPetById" class="method navigator-link" hash-for-method="get_pet_by_id_without_authentication">get_pet_by_id_without_authentication</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="passed.png" width="3%"/>
+                        <a href="#" panel-name="suite-Petstore_Suite" title="com.petstore.api.tests.pet.ConcurrentPetTest" class="method navigator-link" hash-for-method="multiple_delete_request_to_a_single_petid_at_same_time">multiple_delete_request_to_a_single_petid_at_same_time</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="passed.png" width="3%"/>
+                        <a href="#" panel-name="suite-Petstore_Suite" title="com.petstore.api.tests.pet.ConcurrentPetTest" class="method navigator-link" hash-for-method="multiple_updates_to_a_single_pet_at_same_time">multiple_updates_to_a_single_pet_at_same_time</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="passed.png" width="3%"/>
+                        <a href="#" panel-name="suite-Petstore_Suite" title="com.petstore.api.tests.pet.GetPetById" class="method navigator-link" hash-for-method="retreive_a_pet_by_id_not_in_system">retreive_a_pet_by_id_not_in_system</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="passed.png" width="3%"/>
+                        <a href="#" panel-name="suite-Petstore_Suite" title="com.petstore.api.tests.pet.GetPetById" class="method navigator-link" hash-for-method="retreive_a_pet_by_valid_id">retreive_a_pet_by_valid_id</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="passed.png" width="3%"/>
+                        <a href="#" panel-name="suite-Petstore_Suite" title="com.petstore.api.tests.pet.FindPetByStatus" class="method navigator-link" hash-for-method="retrieve_pets_by_available_status">retrieve_pets_by_available_status</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="passed.png" width="3%"/>
+                        <a href="#" panel-name="suite-Petstore_Suite" title="com.petstore.api.tests.pet.FindPetByStatus" class="method navigator-link" hash-for-method="retrieve_pets_by_pending_status">retrieve_pets_by_pending_status</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="passed.png" width="3%"/>
+                        <a href="#" panel-name="suite-Petstore_Suite" title="com.petstore.api.tests.pet.FindPetByStatus" class="method navigator-link" hash-for-method="retrieve_pets_by_sold_status">retrieve_pets_by_sold_status</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="passed.png" width="3%"/>
+                        <a href="#" panel-name="suite-Petstore_Suite" title="com.petstore.api.tests.pet.UpdatePetTest" class="method navigator-link" hash-for-method="update_categoryId_of_pet_with_all_other_valid_values">update_categoryId_of_pet_with_all_other_valid_values</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="passed.png" width="3%"/>
+                        <a href="#" panel-name="suite-Petstore_Suite" title="com.petstore.api.tests.pet.UpdatePetTest" class="method navigator-link" hash-for-method="update_categoryName_of_pet_with_all_other_valid_values">update_categoryName_of_pet_with_all_other_valid_values</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="passed.png" width="3%"/>
+                        <a href="#" panel-name="suite-Petstore_Suite" title="com.petstore.api.tests.pet.UpdatePetTest" class="method navigator-link" hash-for-method="update_id_of_pet_with_all_other_valid_values">update_id_of_pet_with_all_other_valid_values</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="passed.png" width="3%"/>
+                        <a href="#" panel-name="suite-Petstore_Suite" title="com.petstore.api.tests.pet.UpdatePetTest" class="method navigator-link" hash-for-method="update_name_of_pet_with_all_other_valid_values">update_name_of_pet_with_all_other_valid_values</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="passed.png" width="3%"/>
+                        <a href="#" panel-name="suite-Petstore_Suite" title="com.petstore.api.tests.pet.UpdatePetTest" class="method navigator-link" hash-for-method="update_pet_without_id">update_pet_without_id</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="passed.png" width="3%"/>
+                        <a href="#" panel-name="suite-Petstore_Suite" title="com.petstore.api.tests.pet.UpdatePetTest" class="method navigator-link" hash-for-method="update_photoUrls_of_pet_with_all_other_valid_values">update_photoUrls_of_pet_with_all_other_valid_values</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="passed.png" width="3%"/>
+                        <a href="#" panel-name="suite-Petstore_Suite" title="com.petstore.api.tests.pet.UpdatePetTest" class="method navigator-link" hash-for-method="update_status_of_pet_with_other_required_values">update_status_of_pet_with_other_required_values</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="passed.png" width="3%"/>
+                        <a href="#" panel-name="suite-Petstore_Suite" title="com.petstore.api.tests.pet.UpdatePetTest" class="method navigator-link" hash-for-method="update_tagId_of_pet_with_all_other_valid_values">update_tagId_of_pet_with_all_other_valid_values</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="passed.png" width="3%"/>
+                        <a href="#" panel-name="suite-Petstore_Suite" title="com.petstore.api.tests.pet.UpdatePetTest" class="method navigator-link" hash-for-method="update_tagName_of_pet_with_all_other_valid_values">update_tagName_of_pet_with_all_other_valid_values</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                    </div> <!-- method-list-content passed suite-Petstore_Suite -->
+                  </li>
+                </ul>
+              </div> <!-- suite-section-content -->
+            </div> <!-- result-section -->
+          </div> <!-- navigator-suite-content -->
+        </div> <!-- rounded-window -->
+      </div> <!-- suite -->
+    </div> <!-- navigator-root -->
+    <div class="wrapper">
+      <div class="main-panel-root">
+        <div panel-name="suite-Petstore_Suite" class="panel Petstore_Suite">
+          <div class="suite-Petstore_Suite-class-passed">
+            <div class="main-panel-header rounded-window-top">
+              <img src="passed.png"/>
+              <span class="class-name">com.petstore.api.tests.pet.DeletePetTest</span>
+            </div> <!-- main-panel-header rounded-window-top -->
+            <div class="main-panel-content rounded-window-bottom">
+              <div class="method">
+                <div class="method-content">
+                  <a name="delete_a_pet_by_providing_a_invalid_id">
+                  </a> <!-- delete_a_pet_by_providing_a_invalid_id -->
+                  <span class="method-name">delete_a_pet_by_providing_a_invalid_id</span>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+              <div class="method">
+                <div class="method-content">
+                  <a name="delete_a_pet_by_providing_a_valid_pet_id">
+                  </a> <!-- delete_a_pet_by_providing_a_valid_pet_id -->
+                  <span class="method-name">delete_a_pet_by_providing_a_valid_pet_id</span>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+            </div> <!-- main-panel-content rounded-window-bottom -->
+          </div> <!-- suite-Petstore_Suite-class-passed -->
+          <div class="suite-Petstore_Suite-class-passed">
+            <div class="main-panel-header rounded-window-top">
+              <img src="passed.png"/>
+              <span class="class-name">com.petstore.api.tests.pet.GetPetById</span>
+            </div> <!-- main-panel-header rounded-window-top -->
+            <div class="main-panel-content rounded-window-bottom">
+              <div class="method">
+                <div class="method-content">
+                  <a name="get_pet_by_id_without_authentication">
+                  </a> <!-- get_pet_by_id_without_authentication -->
+                  <span class="method-name">get_pet_by_id_without_authentication</span>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+              <div class="method">
+                <div class="method-content">
+                  <a name="retreive_a_pet_by_id_not_in_system">
+                  </a> <!-- retreive_a_pet_by_id_not_in_system -->
+                  <span class="method-name">retreive_a_pet_by_id_not_in_system</span>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+              <div class="method">
+                <div class="method-content">
+                  <a name="retreive_a_pet_by_valid_id">
+                  </a> <!-- retreive_a_pet_by_valid_id -->
+                  <span class="method-name">retreive_a_pet_by_valid_id</span>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+            </div> <!-- main-panel-content rounded-window-bottom -->
+          </div> <!-- suite-Petstore_Suite-class-passed -->
+          <div class="suite-Petstore_Suite-class-passed">
+            <div class="main-panel-header rounded-window-top">
+              <img src="passed.png"/>
+              <span class="class-name">com.petstore.api.tests.pet.ConcurrentPetTest</span>
+            </div> <!-- main-panel-header rounded-window-top -->
+            <div class="main-panel-content rounded-window-bottom">
+              <div class="method">
+                <div class="method-content">
+                  <a name="multiple_delete_request_to_a_single_petid_at_same_time">
+                  </a> <!-- multiple_delete_request_to_a_single_petid_at_same_time -->
+                  <span class="method-name">multiple_delete_request_to_a_single_petid_at_same_time</span>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+              <div class="method">
+                <div class="method-content">
+                  <a name="multiple_updates_to_a_single_pet_at_same_time">
+                  </a> <!-- multiple_updates_to_a_single_pet_at_same_time -->
+                  <span class="method-name">multiple_updates_to_a_single_pet_at_same_time</span>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+            </div> <!-- main-panel-content rounded-window-bottom -->
+          </div> <!-- suite-Petstore_Suite-class-passed -->
+          <div class="suite-Petstore_Suite-class-passed">
+            <div class="main-panel-header rounded-window-top">
+              <img src="passed.png"/>
+              <span class="class-name">com.petstore.api.tests.pet.UpdatePetTest</span>
+            </div> <!-- main-panel-header rounded-window-top -->
+            <div class="main-panel-content rounded-window-bottom">
+              <div class="method">
+                <div class="method-content">
+                  <a name="update_categoryId_of_pet_with_all_other_valid_values">
+                  </a> <!-- update_categoryId_of_pet_with_all_other_valid_values -->
+                  <span class="method-name">update_categoryId_of_pet_with_all_other_valid_values</span>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+              <div class="method">
+                <div class="method-content">
+                  <a name="update_categoryName_of_pet_with_all_other_valid_values">
+                  </a> <!-- update_categoryName_of_pet_with_all_other_valid_values -->
+                  <span class="method-name">update_categoryName_of_pet_with_all_other_valid_values</span>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+              <div class="method">
+                <div class="method-content">
+                  <a name="update_id_of_pet_with_all_other_valid_values">
+                  </a> <!-- update_id_of_pet_with_all_other_valid_values -->
+                  <span class="method-name">update_id_of_pet_with_all_other_valid_values</span>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+              <div class="method">
+                <div class="method-content">
+                  <a name="update_name_of_pet_with_all_other_valid_values">
+                  </a> <!-- update_name_of_pet_with_all_other_valid_values -->
+                  <span class="method-name">update_name_of_pet_with_all_other_valid_values</span>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+              <div class="method">
+                <div class="method-content">
+                  <a name="update_pet_without_id">
+                  </a> <!-- update_pet_without_id -->
+                  <span class="method-name">update_pet_without_id</span>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+              <div class="method">
+                <div class="method-content">
+                  <a name="update_photoUrls_of_pet_with_all_other_valid_values">
+                  </a> <!-- update_photoUrls_of_pet_with_all_other_valid_values -->
+                  <span class="method-name">update_photoUrls_of_pet_with_all_other_valid_values</span>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+              <div class="method">
+                <div class="method-content">
+                  <a name="update_status_of_pet_with_other_required_values">
+                  </a> <!-- update_status_of_pet_with_other_required_values -->
+                  <span class="method-name">update_status_of_pet_with_other_required_values</span>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+              <div class="method">
+                <div class="method-content">
+                  <a name="update_tagId_of_pet_with_all_other_valid_values">
+                  </a> <!-- update_tagId_of_pet_with_all_other_valid_values -->
+                  <span class="method-name">update_tagId_of_pet_with_all_other_valid_values</span>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+              <div class="method">
+                <div class="method-content">
+                  <a name="update_tagName_of_pet_with_all_other_valid_values">
+                  </a> <!-- update_tagName_of_pet_with_all_other_valid_values -->
+                  <span class="method-name">update_tagName_of_pet_with_all_other_valid_values</span>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+            </div> <!-- main-panel-content rounded-window-bottom -->
+          </div> <!-- suite-Petstore_Suite-class-passed -->
+          <div class="suite-Petstore_Suite-class-passed">
+            <div class="main-panel-header rounded-window-top">
+              <img src="passed.png"/>
+              <span class="class-name">com.petstore.api.tests.pet.AddNewPetTest</span>
+            </div> <!-- main-panel-header rounded-window-top -->
+            <div class="main-panel-content rounded-window-bottom">
+              <div class="method">
+                <div class="method-content">
+                  <a name="add_a_pet_with_all_valid_values">
+                  </a> <!-- add_a_pet_with_all_valid_values -->
+                  <span class="method-name">add_a_pet_with_all_valid_values</span>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+              <div class="method">
+                <div class="method-content">
+                  <a name="add_a_pet_with_multiple_photoUrls">
+                  </a> <!-- add_a_pet_with_multiple_photoUrls -->
+                  <span class="method-name">add_a_pet_with_multiple_photoUrls</span>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+              <div class="method">
+                <div class="method-content">
+                  <a name="add_a_pet_with_required_fields_alone">
+                  </a> <!-- add_a_pet_with_required_fields_alone -->
+                  <span class="method-name">add_a_pet_with_required_fields_alone</span>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+              <div class="method">
+                <div class="method-content">
+                  <a name="add_a_pet_with_status_pending">
+                  </a> <!-- add_a_pet_with_status_pending -->
+                  <span class="method-name">add_a_pet_with_status_pending</span>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+              <div class="method">
+                <div class="method-content">
+                  <a name="add_a_pet_with_status_sold">
+                  </a> <!-- add_a_pet_with_status_sold -->
+                  <span class="method-name">add_a_pet_with_status_sold</span>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+            </div> <!-- main-panel-content rounded-window-bottom -->
+          </div> <!-- suite-Petstore_Suite-class-passed -->
+          <div class="suite-Petstore_Suite-class-passed">
+            <div class="main-panel-header rounded-window-top">
+              <img src="passed.png"/>
+              <span class="class-name">com.petstore.api.tests.pet.FindPetByStatus</span>
+            </div> <!-- main-panel-header rounded-window-top -->
+            <div class="main-panel-content rounded-window-bottom">
+              <div class="method">
+                <div class="method-content">
+                  <a name="retrieve_pets_by_available_status">
+                  </a> <!-- retrieve_pets_by_available_status -->
+                  <span class="method-name">retrieve_pets_by_available_status</span>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+              <div class="method">
+                <div class="method-content">
+                  <a name="retrieve_pets_by_pending_status">
+                  </a> <!-- retrieve_pets_by_pending_status -->
+                  <span class="method-name">retrieve_pets_by_pending_status</span>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+              <div class="method">
+                <div class="method-content">
+                  <a name="retrieve_pets_by_sold_status">
+                  </a> <!-- retrieve_pets_by_sold_status -->
+                  <span class="method-name">retrieve_pets_by_sold_status</span>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+            </div> <!-- main-panel-content rounded-window-bottom -->
+          </div> <!-- suite-Petstore_Suite-class-passed -->
+        </div> <!-- panel Petstore_Suite -->
+        <div panel-name="test-xml-Petstore_Suite" class="panel">
+          <div class="main-panel-header rounded-window-top">
+            <span class="header-content">D:\Automation\api\src\test\resources\testng.xml</span>
+          </div> <!-- main-panel-header rounded-window-top -->
+          <div class="main-panel-content rounded-window-bottom">
+            <pre>
+&lt;?xml version=&quot;1.0&quot; encoding=&quot;UTF-8&quot;?&gt;
+&lt;!DOCTYPE suite SYSTEM &quot;https://testng.org/testng-1.0.dtd&quot;&gt;
+&lt;suite name=&quot;Petstore Suite&quot; guice-stage=&quot;DEVELOPMENT&quot; verbose=&quot;0&quot;&gt;
+  &lt;listeners&gt;
+    &lt;listener class-name=&quot;io.qameta.allure.testng.AllureTestNg&quot;/&gt;
+  &lt;/listeners&gt;
+  &lt;test thread-count=&quot;5&quot; name=&quot;Pet Tests&quot; verbose=&quot;0&quot;&gt;
+    &lt;groups&gt;
+      &lt;run&gt;
+        &lt;exclude name=&quot;&quot;/&gt;
+      &lt;/run&gt;
+    &lt;/groups&gt;
+    &lt;packages&gt;
+      &lt;package name=&quot;com.petstore.api.tests&quot;/&gt;
+    &lt;/packages&gt;
+    &lt;classes&gt;
+      &lt;class name=&quot;com.petstore.api.tests.pet.AddNewPetTest&quot;/&gt;
+      &lt;class name=&quot;com.petstore.api.tests.pet.UpdatePetTest&quot;/&gt;
+      &lt;class name=&quot;com.petstore.api.tests.pet.GetPetById&quot;/&gt;
+      &lt;class name=&quot;com.petstore.api.tests.pet.FindPetByStatus&quot;/&gt;
+      &lt;class name=&quot;com.petstore.api.tests.pet.DeletePetTest&quot;/&gt;
+      &lt;class name=&quot;com.petstore.api.tests.pet.ConcurrentPetTest&quot;/&gt;
+    &lt;/classes&gt;
+  &lt;/test&gt; &lt;!-- Pet Tests --&gt;
+&lt;/suite&gt; &lt;!-- Petstore Suite --&gt;
+            </pre>
+          </div> <!-- main-panel-content rounded-window-bottom -->
+        </div> <!-- panel -->
+        <div panel-name="testlist-Petstore_Suite" class="panel">
+          <div class="main-panel-header rounded-window-top">
+            <span class="header-content">Tests for Petstore Suite</span>
+          </div> <!-- main-panel-header rounded-window-top -->
+          <div class="main-panel-content rounded-window-bottom">
+            <ul>
+              <li>
+                <span class="test-name">Pet Tests (6 classes)</span>
+              </li>
+            </ul>
+          </div> <!-- main-panel-content rounded-window-bottom -->
+        </div> <!-- panel -->
+        <div panel-name="group-Petstore_Suite" class="panel">
+          <div class="main-panel-header rounded-window-top">
+            <span class="header-content">Groups for Petstore Suite</span>
+          </div> <!-- main-panel-header rounded-window-top -->
+          <div class="main-panel-content rounded-window-bottom">
+            <div class="test-group">
+              <span class="test-group-name">add_new_pet_1</span>
+              <br/>
+              <div class="method-in-group">
+                <span class="method-in-group-name">add_a_pet_with_all_valid_values</span>
+                <br/>
+              </div> <!-- method-in-group -->
+            </div> <!-- test-group -->
+            <div class="test-group">
+              <span class="test-group-name">add_new_pet_2</span>
+              <br/>
+              <div class="method-in-group">
+                <span class="method-in-group-name">add_a_pet_with_required_fields_alone</span>
+                <br/>
+              </div> <!-- method-in-group -->
+            </div> <!-- test-group -->
+            <div class="test-group">
+              <span class="test-group-name">add_new_pet_3</span>
+              <br/>
+              <div class="method-in-group">
+                <span class="method-in-group-name">add_a_pet_with_status_sold</span>
+                <br/>
+              </div> <!-- method-in-group -->
+            </div> <!-- test-group -->
+            <div class="test-group">
+              <span class="test-group-name">add_new_pet_4</span>
+              <br/>
+              <div class="method-in-group">
+                <span class="method-in-group-name">add_a_pet_with_status_pending</span>
+                <br/>
+              </div> <!-- method-in-group -->
+            </div> <!-- test-group -->
+            <div class="test-group">
+              <span class="test-group-name">add_new_pet_5</span>
+              <br/>
+              <div class="method-in-group">
+                <span class="method-in-group-name">add_a_pet_with_multiple_photoUrls</span>
+                <br/>
+              </div> <!-- method-in-group -->
+            </div> <!-- test-group -->
+            <div class="test-group">
+              <span class="test-group-name">delete_a_pet_1</span>
+              <br/>
+              <div class="method-in-group">
+                <span class="method-in-group-name">delete_a_pet_by_providing_a_valid_pet_id</span>
+                <br/>
+              </div> <!-- method-in-group -->
+            </div> <!-- test-group -->
+            <div class="test-group">
+              <span class="test-group-name">delete_a_pet_2</span>
+              <br/>
+              <div class="method-in-group">
+                <span class="method-in-group-name">multiple_delete_request_to_a_single_petid_at_same_time</span>
+                <br/>
+              </div> <!-- method-in-group -->
+            </div> <!-- test-group -->
+            <div class="test-group">
+              <span class="test-group-name">delete_a_pet_4</span>
+              <br/>
+              <div class="method-in-group">
+                <span class="method-in-group-name">delete_a_pet_by_providing_a_invalid_id</span>
+                <br/>
+              </div> <!-- method-in-group -->
+            </div> <!-- test-group -->
+            <div class="test-group">
+              <span class="test-group-name">find_by_status_1</span>
+              <br/>
+              <div class="method-in-group">
+                <span class="method-in-group-name">retrieve_pets_by_available_status</span>
+                <br/>
+              </div> <!-- method-in-group -->
+            </div> <!-- test-group -->
+            <div class="test-group">
+              <span class="test-group-name">find_by_status_2</span>
+              <br/>
+              <div class="method-in-group">
+                <span class="method-in-group-name">retrieve_pets_by_pending_status</span>
+                <br/>
+              </div> <!-- method-in-group -->
+            </div> <!-- test-group -->
+            <div class="test-group">
+              <span class="test-group-name">find_by_status_3</span>
+              <br/>
+              <div class="method-in-group">
+                <span class="method-in-group-name">retrieve_pets_by_sold_status</span>
+                <br/>
+              </div> <!-- method-in-group -->
+            </div> <!-- test-group -->
+            <div class="test-group">
+              <span class="test-group-name">get_by_petId_1</span>
+              <br/>
+              <div class="method-in-group">
+                <span class="method-in-group-name">retreive_a_pet_by_valid_id</span>
+                <br/>
+              </div> <!-- method-in-group -->
+            </div> <!-- test-group -->
+            <div class="test-group">
+              <span class="test-group-name">get_by_petId_2</span>
+              <br/>
+              <div class="method-in-group">
+                <span class="method-in-group-name">get_pet_by_id_without_authentication</span>
+                <br/>
+              </div> <!-- method-in-group -->
+            </div> <!-- test-group -->
+            <div class="test-group">
+              <span class="test-group-name">get_by_petId_3</span>
+              <br/>
+              <div class="method-in-group">
+                <span class="method-in-group-name">retreive_a_pet_by_id_not_in_system</span>
+                <br/>
+              </div> <!-- method-in-group -->
+            </div> <!-- test-group -->
+            <div class="test-group">
+              <span class="test-group-name">smoke</span>
+              <br/>
+              <div class="method-in-group">
+                <span class="method-in-group-name">add_a_pet_with_all_valid_values</span>
+                <br/>
+              </div> <!-- method-in-group -->
+              <div class="method-in-group">
+                <span class="method-in-group-name">add_a_pet_with_multiple_photoUrls</span>
+                <br/>
+              </div> <!-- method-in-group -->
+              <div class="method-in-group">
+                <span class="method-in-group-name">add_a_pet_with_required_fields_alone</span>
+                <br/>
+              </div> <!-- method-in-group -->
+              <div class="method-in-group">
+                <span class="method-in-group-name">add_a_pet_with_status_pending</span>
+                <br/>
+              </div> <!-- method-in-group -->
+              <div class="method-in-group">
+                <span class="method-in-group-name">add_a_pet_with_status_sold</span>
+                <br/>
+              </div> <!-- method-in-group -->
+              <div class="method-in-group">
+                <span class="method-in-group-name">delete_a_pet_by_providing_a_invalid_id</span>
+                <br/>
+              </div> <!-- method-in-group -->
+              <div class="method-in-group">
+                <span class="method-in-group-name">delete_a_pet_by_providing_a_valid_pet_id</span>
+                <br/>
+              </div> <!-- method-in-group -->
+              <div class="method-in-group">
+                <span class="method-in-group-name">get_pet_by_id_without_authentication</span>
+                <br/>
+              </div> <!-- method-in-group -->
+              <div class="method-in-group">
+                <span class="method-in-group-name">multiple_delete_request_to_a_single_petid_at_same_time</span>
+                <br/>
+              </div> <!-- method-in-group -->
+              <div class="method-in-group">
+                <span class="method-in-group-name">multiple_updates_to_a_single_pet_at_same_time</span>
+                <br/>
+              </div> <!-- method-in-group -->
+              <div class="method-in-group">
+                <span class="method-in-group-name">retreive_a_pet_by_id_not_in_system</span>
+                <br/>
+              </div> <!-- method-in-group -->
+              <div class="method-in-group">
+                <span class="method-in-group-name">retreive_a_pet_by_valid_id</span>
+                <br/>
+              </div> <!-- method-in-group -->
+              <div class="method-in-group">
+                <span class="method-in-group-name">retrieve_pets_by_available_status</span>
+                <br/>
+              </div> <!-- method-in-group -->
+              <div class="method-in-group">
+                <span class="method-in-group-name">retrieve_pets_by_pending_status</span>
+                <br/>
+              </div> <!-- method-in-group -->
+              <div class="method-in-group">
+                <span class="method-in-group-name">retrieve_pets_by_sold_status</span>
+                <br/>
+              </div> <!-- method-in-group -->
+              <div class="method-in-group">
+                <span class="method-in-group-name">update_categoryId_of_pet_with_all_other_valid_values</span>
+                <br/>
+              </div> <!-- method-in-group -->
+              <div class="method-in-group">
+                <span class="method-in-group-name">update_categoryName_of_pet_with_all_other_valid_values</span>
+                <br/>
+              </div> <!-- method-in-group -->
+              <div class="method-in-group">
+                <span class="method-in-group-name">update_id_of_pet_with_all_other_valid_values</span>
+                <br/>
+              </div> <!-- method-in-group -->
+              <div class="method-in-group">
+                <span class="method-in-group-name">update_name_of_pet_with_all_other_valid_values</span>
+                <br/>
+              </div> <!-- method-in-group -->
+              <div class="method-in-group">
+                <span class="method-in-group-name">update_pet_without_id</span>
+                <br/>
+              </div> <!-- method-in-group -->
+              <div class="method-in-group">
+                <span class="method-in-group-name">update_photoUrls_of_pet_with_all_other_valid_values</span>
+                <br/>
+              </div> <!-- method-in-group -->
+              <div class="method-in-group">
+                <span class="method-in-group-name">update_status_of_pet_with_other_required_values</span>
+                <br/>
+              </div> <!-- method-in-group -->
+              <div class="method-in-group">
+                <span class="method-in-group-name">update_tagId_of_pet_with_all_other_valid_values</span>
+                <br/>
+              </div> <!-- method-in-group -->
+              <div class="method-in-group">
+                <span class="method-in-group-name">update_tagName_of_pet_with_all_other_valid_values</span>
+                <br/>
+              </div> <!-- method-in-group -->
+            </div> <!-- test-group -->
+            <div class="test-group">
+              <span class="test-group-name">update_existing_pet_1</span>
+              <br/>
+              <div class="method-in-group">
+                <span class="method-in-group-name">update_name_of_pet_with_all_other_valid_values</span>
+                <br/>
+              </div> <!-- method-in-group -->
+            </div> <!-- test-group -->
+            <div class="test-group">
+              <span class="test-group-name">update_existing_pet_10</span>
+              <br/>
+              <div class="method-in-group">
+                <span class="method-in-group-name">multiple_updates_to_a_single_pet_at_same_time</span>
+                <br/>
+              </div> <!-- method-in-group -->
+            </div> <!-- test-group -->
+            <div class="test-group">
+              <span class="test-group-name">update_existing_pet_2</span>
+              <br/>
+              <div class="method-in-group">
+                <span class="method-in-group-name">update_photoUrls_of_pet_with_all_other_valid_values</span>
+                <br/>
+              </div> <!-- method-in-group -->
+            </div> <!-- test-group -->
+            <div class="test-group">
+              <span class="test-group-name">update_existing_pet_3</span>
+              <br/>
+              <div class="method-in-group">
+                <span class="method-in-group-name">update_id_of_pet_with_all_other_valid_values</span>
+                <br/>
+              </div> <!-- method-in-group -->
+            </div> <!-- test-group -->
+            <div class="test-group">
+              <span class="test-group-name">update_existing_pet_4</span>
+              <br/>
+              <div class="method-in-group">
+                <span class="method-in-group-name">update_pet_without_id</span>
+                <br/>
+              </div> <!-- method-in-group -->
+            </div> <!-- test-group -->
+            <div class="test-group">
+              <span class="test-group-name">update_existing_pet_5</span>
+              <br/>
+              <div class="method-in-group">
+                <span class="method-in-group-name">update_categoryId_of_pet_with_all_other_valid_values</span>
+                <br/>
+              </div> <!-- method-in-group -->
+            </div> <!-- test-group -->
+            <div class="test-group">
+              <span class="test-group-name">update_existing_pet_6</span>
+              <br/>
+              <div class="method-in-group">
+                <span class="method-in-group-name">update_categoryName_of_pet_with_all_other_valid_values</span>
+                <br/>
+              </div> <!-- method-in-group -->
+            </div> <!-- test-group -->
+            <div class="test-group">
+              <span class="test-group-name">update_existing_pet_7</span>
+              <br/>
+              <div class="method-in-group">
+                <span class="method-in-group-name">update_tagId_of_pet_with_all_other_valid_values</span>
+                <br/>
+              </div> <!-- method-in-group -->
+            </div> <!-- test-group -->
+            <div class="test-group">
+              <span class="test-group-name">update_existing_pet_8</span>
+              <br/>
+              <div class="method-in-group">
+                <span class="method-in-group-name">update_tagName_of_pet_with_all_other_valid_values</span>
+                <br/>
+              </div> <!-- method-in-group -->
+            </div> <!-- test-group -->
+            <div class="test-group">
+              <span class="test-group-name">update_existing_pet_9</span>
+              <br/>
+              <div class="method-in-group">
+                <span class="method-in-group-name">update_status_of_pet_with_other_required_values</span>
+                <br/>
+              </div> <!-- method-in-group -->
+            </div> <!-- test-group -->
+          </div> <!-- main-panel-content rounded-window-bottom -->
+        </div> <!-- panel -->
+        <div panel-name="times-Petstore_Suite" class="panel">
+          <div class="main-panel-header rounded-window-top">
+            <span class="header-content">Times for Petstore Suite</span>
+          </div> <!-- main-panel-header rounded-window-top -->
+          <div class="main-panel-content rounded-window-bottom">
+            <div class="times-div">
+              <script type="text/javascript">
+suiteTableInitFunctions.push('tableData_Petstore_Suite');
+function tableData_Petstore_Suite() {
+var data = new google.visualization.DataTable();
+data.addColumn('number', 'Number');
+data.addColumn('string', 'Method');
+data.addColumn('string', 'Class');
+data.addColumn('number', 'Time (ms)');
+data.addRows(24);
+data.setCell(0, 0, 0)
+data.setCell(0, 1, 'get_pet_by_id_without_authentication')
+data.setCell(0, 2, 'com.petstore.api.tests.pet.GetPetById')
+data.setCell(0, 3, 3985);
+data.setCell(1, 0, 1)
+data.setCell(1, 1, 'add_a_pet_with_all_valid_values')
+data.setCell(1, 2, 'com.petstore.api.tests.pet.AddNewPetTest')
+data.setCell(1, 3, 2920);
+data.setCell(2, 0, 2)
+data.setCell(2, 1, 'retrieve_pets_by_available_status')
+data.setCell(2, 2, 'com.petstore.api.tests.pet.FindPetByStatus')
+data.setCell(2, 3, 2554);
+data.setCell(3, 0, 3)
+data.setCell(3, 1, 'retreive_a_pet_by_valid_id')
+data.setCell(3, 2, 'com.petstore.api.tests.pet.GetPetById')
+data.setCell(3, 3, 1945);
+data.setCell(4, 0, 4)
+data.setCell(4, 1, 'update_id_of_pet_with_all_other_valid_values')
+data.setCell(4, 2, 'com.petstore.api.tests.pet.UpdatePetTest')
+data.setCell(4, 3, 1550);
+data.setCell(5, 0, 5)
+data.setCell(5, 1, 'add_a_pet_with_status_pending')
+data.setCell(5, 2, 'com.petstore.api.tests.pet.AddNewPetTest')
+data.setCell(5, 3, 1529);
+data.setCell(6, 0, 6)
+data.setCell(6, 1, 'update_tagId_of_pet_with_all_other_valid_values')
+data.setCell(6, 2, 'com.petstore.api.tests.pet.UpdatePetTest')
+data.setCell(6, 3, 1506);
+data.setCell(7, 0, 7)
+data.setCell(7, 1, 'multiple_updates_to_a_single_pet_at_same_time')
+data.setCell(7, 2, 'com.petstore.api.tests.pet.ConcurrentPetTest')
+data.setCell(7, 3, 1504);
+data.setCell(8, 0, 8)
+data.setCell(8, 1, 'update_pet_without_id')
+data.setCell(8, 2, 'com.petstore.api.tests.pet.UpdatePetTest')
+data.setCell(8, 3, 1487);
+data.setCell(9, 0, 9)
+data.setCell(9, 1, 'multiple_delete_request_to_a_single_petid_at_same_time')
+data.setCell(9, 2, 'com.petstore.api.tests.pet.ConcurrentPetTest')
+data.setCell(9, 3, 1487);
+data.setCell(10, 0, 10)
+data.setCell(10, 1, 'update_categoryName_of_pet_with_all_other_valid_values')
+data.setCell(10, 2, 'com.petstore.api.tests.pet.UpdatePetTest')
+data.setCell(10, 3, 1485);
+data.setCell(11, 0, 11)
+data.setCell(11, 1, 'add_a_pet_with_required_fields_alone')
+data.setCell(11, 2, 'com.petstore.api.tests.pet.AddNewPetTest')
+data.setCell(11, 3, 1466);
+data.setCell(12, 0, 12)
+data.setCell(12, 1, 'retreive_a_pet_by_id_not_in_system')
+data.setCell(12, 2, 'com.petstore.api.tests.pet.GetPetById')
+data.setCell(12, 3, 1466);
+data.setCell(13, 0, 13)
+data.setCell(13, 1, 'update_name_of_pet_with_all_other_valid_values')
+data.setCell(13, 2, 'com.petstore.api.tests.pet.UpdatePetTest')
+data.setCell(13, 3, 1465);
+data.setCell(14, 0, 14)
+data.setCell(14, 1, 'add_a_pet_with_multiple_photoUrls')
+data.setCell(14, 2, 'com.petstore.api.tests.pet.AddNewPetTest')
+data.setCell(14, 3, 1461);
+data.setCell(15, 0, 15)
+data.setCell(15, 1, 'retrieve_pets_by_sold_status')
+data.setCell(15, 2, 'com.petstore.api.tests.pet.FindPetByStatus')
+data.setCell(15, 3, 1460);
+data.setCell(16, 0, 16)
+data.setCell(16, 1, 'add_a_pet_with_status_sold')
+data.setCell(16, 2, 'com.petstore.api.tests.pet.AddNewPetTest')
+data.setCell(16, 3, 1458);
+data.setCell(17, 0, 17)
+data.setCell(17, 1, 'update_tagName_of_pet_with_all_other_valid_values')
+data.setCell(17, 2, 'com.petstore.api.tests.pet.UpdatePetTest')
+data.setCell(17, 3, 1457);
+data.setCell(18, 0, 18)
+data.setCell(18, 1, 'retrieve_pets_by_pending_status')
+data.setCell(18, 2, 'com.petstore.api.tests.pet.FindPetByStatus')
+data.setCell(18, 3, 1451);
+data.setCell(19, 0, 19)
+data.setCell(19, 1, 'delete_a_pet_by_providing_a_invalid_id')
+data.setCell(19, 2, 'com.petstore.api.tests.pet.DeletePetTest')
+data.setCell(19, 3, 1448);
+data.setCell(20, 0, 20)
+data.setCell(20, 1, 'update_categoryId_of_pet_with_all_other_valid_values')
+data.setCell(20, 2, 'com.petstore.api.tests.pet.UpdatePetTest')
+data.setCell(20, 3, 1439);
+data.setCell(21, 0, 21)
+data.setCell(21, 1, 'update_status_of_pet_with_other_required_values')
+data.setCell(21, 2, 'com.petstore.api.tests.pet.UpdatePetTest')
+data.setCell(21, 3, 1438);
+data.setCell(22, 0, 22)
+data.setCell(22, 1, 'update_photoUrls_of_pet_with_all_other_valid_values')
+data.setCell(22, 2, 'com.petstore.api.tests.pet.UpdatePetTest')
+data.setCell(22, 3, 1438);
+data.setCell(23, 0, 23)
+data.setCell(23, 1, 'delete_a_pet_by_providing_a_valid_pet_id')
+data.setCell(23, 2, 'com.petstore.api.tests.pet.DeletePetTest')
+data.setCell(23, 3, 1426);
+window.suiteTableData['Petstore_Suite']= { tableData: data, tableDiv: 'times-div-Petstore_Suite'}
+return data;
+}
+              </script>
+              <span class="suite-total-time">Total running time: 40 seconds</span>
+              <div id="times-div-Petstore_Suite">
+              </div> <!-- times-div-Petstore_Suite -->
+            </div> <!-- times-div -->
+          </div> <!-- main-panel-content rounded-window-bottom -->
+        </div> <!-- panel -->
+        <div panel-name="reporter-Petstore_Suite" class="panel">
+          <div class="main-panel-header rounded-window-top">
+            <span class="header-content">Reporter output for Petstore Suite</span>
+          </div> <!-- main-panel-header rounded-window-top -->
+          <div class="main-panel-content rounded-window-bottom">
+          </div> <!-- main-panel-content rounded-window-bottom -->
+        </div> <!-- panel -->
+        <div panel-name="ignored-methods-Petstore_Suite" class="panel">
+          <div class="main-panel-header rounded-window-top">
+            <span class="header-content">11 ignored methods</span>
+          </div> <!-- main-panel-header rounded-window-top -->
+          <div class="main-panel-content rounded-window-bottom">
+            <div class="ignored-class-div">
+              <span class="ignored-class-name">com.petstore.api.tests.pet.DeletePetTest</span>
+              <div class="ignored-methods-div">
+                <span class="ignored-method-name">add_a_pet_without_apiKey_header</span>
+                <br/>
+              </div> <!-- ignored-methods-div -->
+            </div> <!-- ignored-class-div -->
+            <div class="ignored-class-div">
+              <span class="ignored-class-name">com.petstore.api.tests.pet.UpdatePetTest</span>
+              <div class="ignored-methods-div">
+                <span class="ignored-method-name">update_non_existent_pet_returns_404</span>
+                <br/>
+                <span class="ignored-method-name">update_a_pet_without_apiKey</span>
+                <br/>
+                <span class="ignored-method-name">add_a_pet_with_invalid_value_in_status</span>
+                <br/>
+                <span class="ignored-method-name">add_a_pet_without_required_fields</span>
+                <br/>
+              </div> <!-- ignored-methods-div -->
+            </div> <!-- ignored-class-div -->
+            <div class="ignored-class-div">
+              <span class="ignored-class-name">com.petstore.api.tests.pet.AddNewPetTest</span>
+              <div class="ignored-methods-div">
+                <span class="ignored-method-name">add_a_pet_without_required_fields</span>
+                <br/>
+                <span class="ignored-method-name">add_a_pet_with_invalid_value_in_status</span>
+                <br/>
+                <span class="ignored-method-name">add_a_pet_without_apiKey_header</span>
+                <br/>
+                <span class="ignored-method-name">add_a_pet_with_duplicate_id_should_conflict</span>
+                <br/>
+              </div> <!-- ignored-methods-div -->
+            </div> <!-- ignored-class-div -->
+            <div class="ignored-class-div">
+              <span class="ignored-class-name">com.petstore.api.tests.pet.FindPetByStatus</span>
+              <div class="ignored-methods-div">
+                <span class="ignored-method-name">retrieve_pets_by_invalid_status</span>
+                <br/>
+                <span class="ignored-method-name">retrieve_pets_by_multiple_valid_status</span>
+                <br/>
+              </div> <!-- ignored-methods-div -->
+            </div> <!-- ignored-class-div -->
+          </div> <!-- main-panel-content rounded-window-bottom -->
+        </div> <!-- panel -->
+        <div panel-name="chronological-Petstore_Suite" class="panel">
+          <div class="main-panel-header rounded-window-top">
+            <span class="header-content">Methods in chronological order</span>
+          </div> <!-- main-panel-header rounded-window-top -->
+          <div class="main-panel-content rounded-window-bottom">
+            <div class="chronological-class">
+              <div class="chronological-class-name">com.petstore.api.tests.pet.AddNewPetTest</div> <!-- chronological-class-name -->
+              <div class="configuration-class before">
+                <span class="method-name">setUpBase</span>
+                <span class="method-start">0 ms</span>
+              </div> <!-- configuration-class before -->
+              <div class="test-method">
+                <span class="method-name">add_a_pet_with_all_valid_values</span>
+                <span class="method-start">677 ms</span>
+              </div> <!-- test-method -->
+              <div class="test-method">
+                <span class="method-name">add_a_pet_with_multiple_photoUrls</span>
+                <span class="method-start">3603 ms</span>
+              </div> <!-- test-method -->
+              <div class="test-method">
+                <span class="method-name">add_a_pet_with_required_fields_alone</span>
+                <span class="method-start">5066 ms</span>
+              </div> <!-- test-method -->
+              <div class="test-method">
+                <span class="method-name">add_a_pet_with_status_pending</span>
+                <span class="method-start">6534 ms</span>
+              </div> <!-- test-method -->
+              <div class="test-method">
+                <span class="method-name">add_a_pet_with_status_sold</span>
+                <span class="method-start">8064 ms</span>
+              </div> <!-- test-method -->
+            </div> <!-- chronological-class -->
+            <div class="chronological-class">
+              <div class="chronological-class-name">com.petstore.api.tests.pet.UpdatePetTest</div> <!-- chronological-class-name -->
+              <div class="configuration-class before">
+                <span class="method-name">setUpBase</span>
+                <span class="method-start">9525 ms</span>
+              </div> <!-- configuration-class before -->
+              <div class="configuration-class before">
+                <span class="method-name">createPet</span>
+                <span class="method-start">9528 ms</span>
+              </div> <!-- configuration-class before -->
+              <div class="test-method">
+                <span class="method-name">update_categoryId_of_pet_with_all_other_valid_values</span>
+                <span class="method-start">10969 ms</span>
+              </div> <!-- test-method -->
+              <div class="test-method">
+                <span class="method-name">update_categoryName_of_pet_with_all_other_valid_values</span>
+                <span class="method-start">12411 ms</span>
+              </div> <!-- test-method -->
+              <div class="test-method">
+                <span class="method-name">update_id_of_pet_with_all_other_valid_values</span>
+                <span class="method-start">13899 ms</span>
+              </div> <!-- test-method -->
+              <div class="test-method">
+                <span class="method-name">update_name_of_pet_with_all_other_valid_values</span>
+                <span class="method-start">15451 ms</span>
+              </div> <!-- test-method -->
+              <div class="test-method">
+                <span class="method-name">update_pet_without_id</span>
+                <span class="method-start">16918 ms</span>
+              </div> <!-- test-method -->
+              <div class="test-method">
+                <span class="method-name">update_photoUrls_of_pet_with_all_other_valid_values</span>
+                <span class="method-start">18407 ms</span>
+              </div> <!-- test-method -->
+              <div class="test-method">
+                <span class="method-name">update_status_of_pet_with_other_required_values</span>
+                <span class="method-start">19847 ms</span>
+              </div> <!-- test-method -->
+              <div class="test-method">
+                <span class="method-name">update_tagId_of_pet_with_all_other_valid_values</span>
+                <span class="method-start">21287 ms</span>
+              </div> <!-- test-method -->
+              <div class="test-method">
+                <span class="method-name">update_tagName_of_pet_with_all_other_valid_values</span>
+                <span class="method-start">22796 ms</span>
+              </div> <!-- test-method -->
+            </div> <!-- chronological-class -->
+            <div class="chronological-class">
+              <div class="chronological-class-name">com.petstore.api.tests.pet.GetPetById</div> <!-- chronological-class-name -->
+              <div class="configuration-class before">
+                <span class="method-name">setUpBase</span>
+                <span class="method-start">24256 ms</span>
+              </div> <!-- configuration-class before -->
+              <div class="configuration-method before">
+                <span class="method-name">createPet</span>
+                <span class="method-start">24260 ms</span>
+              </div> <!-- configuration-method before -->
+              <div class="test-method">
+                <span class="method-name">get_pet_by_id_without_authentication</span>
+                <span class="method-start">25751 ms</span>
+              </div> <!-- test-method -->
+              <div class="configuration-method before">
+                <span class="method-name">createPet</span>
+                <span class="method-start">29738 ms</span>
+              </div> <!-- configuration-method before -->
+              <div class="test-method">
+                <span class="method-name">retreive_a_pet_by_id_not_in_system</span>
+                <span class="method-start">31240 ms</span>
+              </div> <!-- test-method -->
+              <div class="configuration-method before">
+                <span class="method-name">createPet</span>
+                <span class="method-start">32708 ms</span>
+              </div> <!-- configuration-method before -->
+              <div class="test-method">
+                <span class="method-name">retreive_a_pet_by_valid_id</span>
+                <span class="method-start">34161 ms</span>
+              </div> <!-- test-method -->
+            </div> <!-- chronological-class -->
+            <div class="chronological-class">
+              <div class="chronological-class-name">com.petstore.api.tests.pet.FindPetByStatus</div> <!-- chronological-class-name -->
+              <div class="configuration-class before">
+                <span class="method-name">setUpBase</span>
+                <span class="method-start">36108 ms</span>
+              </div> <!-- configuration-class before -->
+              <div class="test-method">
+                <span class="method-name">retrieve_pets_by_available_status</span>
+                <span class="method-start">36111 ms</span>
+              </div> <!-- test-method -->
+              <div class="test-method">
+                <span class="method-name">retrieve_pets_by_pending_status</span>
+                <span class="method-start">38668 ms</span>
+              </div> <!-- test-method -->
+              <div class="test-method">
+                <span class="method-name">retrieve_pets_by_sold_status</span>
+                <span class="method-start">40121 ms</span>
+              </div> <!-- test-method -->
+            </div> <!-- chronological-class -->
+            <div class="chronological-class">
+              <div class="chronological-class-name">com.petstore.api.tests.pet.DeletePetTest</div> <!-- chronological-class-name -->
+              <div class="configuration-class before">
+                <span class="method-name">setUpBase</span>
+                <span class="method-start">41583 ms</span>
+              </div> <!-- configuration-class before -->
+              <div class="configuration-method before">
+                <span class="method-name">createPet</span>
+                <span class="method-start">41586 ms</span>
+              </div> <!-- configuration-method before -->
+              <div class="test-method">
+                <span class="method-name">delete_a_pet_by_providing_a_invalid_id</span>
+                <span class="method-start">43043 ms</span>
+              </div> <!-- test-method -->
+              <div class="configuration-method before">
+                <span class="method-name">createPet</span>
+                <span class="method-start">44493 ms</span>
+              </div> <!-- configuration-method before -->
+              <div class="test-method">
+                <span class="method-name">delete_a_pet_by_providing_a_valid_pet_id</span>
+                <span class="method-start">45944 ms</span>
+              </div> <!-- test-method -->
+            </div> <!-- chronological-class -->
+            <div class="chronological-class">
+              <div class="chronological-class-name">com.petstore.api.tests.pet.ConcurrentPetTest</div> <!-- chronological-class-name -->
+              <div class="configuration-class before">
+                <span class="method-name">setUpBase</span>
+                <span class="method-start">47371 ms</span>
+              </div> <!-- configuration-class before -->
+              <div class="configuration-class before">
+                <span class="method-name">createPet</span>
+                <span class="method-start">47376 ms</span>
+              </div> <!-- configuration-class before -->
+              <div class="test-method">
+                <span class="method-name">multiple_delete_request_to_a_single_petid_at_same_time</span>
+                <span class="method-start">48820 ms</span>
+              </div> <!-- test-method -->
+              <div class="test-method">
+                <span class="method-name">multiple_updates_to_a_single_pet_at_same_time</span>
+                <span class="method-start">50310 ms</span>
+              </div> <!-- test-method -->
+          </div> <!-- main-panel-content rounded-window-bottom -->
+        </div> <!-- panel -->
+      </div> <!-- main-panel-root -->
+    </div> <!-- wrapper -->
+  </body>
+<script type="text/javascript" src="testng-reports2.js"></script>
+</html>

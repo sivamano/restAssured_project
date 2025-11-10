@@ -1,0 +1,12 @@
+com\petstore\api\tests\pet\DeletePetTest.class
+com\petstore\api\base\TestBase.class
+com\petstore\api\testdata\PetBuilder.class
+com\petstore\api\tests\pet\UpdatePetTest.class
+com\petstore\api\utils\PetApiHelper$1.class
+com\petstore\api\tests\pet\AddNewPetTest.class
+com\petstore\api\tests\pet\Practise.class
+com\petstore\api\tests\pet\FindPetByStatus.class
+com\petstore\api\tests\pet\ConcurrentPetTest.class
+com\petstore\api\tests\pet\GetPetById.class
+com\petstore\api\utils\PetApiHelper.class
+com\petstore\api\testdata\PetTestDataGenerator.class

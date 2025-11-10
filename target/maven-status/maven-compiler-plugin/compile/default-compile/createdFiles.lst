@@ -1,0 +1,11 @@
+com\petstore\api\core\config\EnvFileLoader.class
+com\petstore\api\core\config\EndpointsResolver.class
+com\petstore\api\core\http\RequestSpecFactory.class
+com\petstore\api\core\clients\PetApi.class
+com\petstore\api\core\model\ApiError.class
+com\petstore\api\core\model\Pet$Tag.class
+com\petstore\api\core\model\Pet.class
+com\petstore\api\core\model\Pet$Category.class
+com\petstore\api\core\http\BaseApiClient.class
+com\petstore\api\core\config\ApiCredentialsLoader.class
+com\petstore\api\core\config\EnvBaseUrlLoader.class

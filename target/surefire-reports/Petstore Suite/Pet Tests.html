@@ -1,0 +1,200 @@
+<html>
+<head>
+<title>TestNG:  Pet Tests</title>
+<link href="../testng.css" rel="stylesheet" type="text/css" />
+<link href="../my-testng.css" rel="stylesheet" type="text/css" />
+
+<style type="text/css">
+.log { display: none;} 
+.stack-trace { display: none;} 
+</style>
+<script type="text/javascript">
+<!--
+function flip(e) {
+  current = e.style.display;
+  if (current == 'block') {
+    e.style.display = 'none';
+    return 0;
+  }
+  else {
+    e.style.display = 'block';
+    return 1;
+  }
+}
+
+function toggleBox(szDivId, elem, msg1, msg2)
+{
+  var res = -1;  if (document.getElementById) {
+    res = flip(document.getElementById(szDivId));
+  }
+  else if (document.all) {
+    // this is the way old msie versions work
+    res = flip(document.all[szDivId]);
+  }
+  if(elem) {
+    if(res == 0) elem.innerHTML = msg1; else elem.innerHTML = msg2;
+  }
+
+}
+
+function toggleAllBoxes() {
+  if (document.getElementsByTagName) {
+    d = document.getElementsByTagName('div');
+    for (i = 0; i < d.length; i++) {
+      if (d[i].className == 'log') {
+        flip(d[i]);
+      }
+    }
+  }
+}
+
+// -->
+</script>
+
+</head>
+<body>
+<h2 align='center'>Pet Tests</h2><table border='1' align="center">
+<tr>
+<td>Tests passed/Failed/Skipped:</td><td>24/0/0</td>
+</tr><tr>
+<td>Started on:</td><td>Sun Oct 05 17:21:35 IST 2025</td>
+</tr>
+<tr><td>Total time:</td><td>51 seconds (51980 ms)</td>
+</tr><tr>
+<td>Included groups:</td><td></td>
+</tr><tr>
+<td>Excluded groups:</td><td> </td>
+</tr>
+</table><p/>
+<small><i>(Hover the method name to see the test class name)</i></small><p/>
+<table width='100%' border='1' class='invocation-passed'>
+<tr><td colspan='4' align='center'><b>PASSED TESTS</b></td></tr>
+<tr><td><b>Test method</b></td>
+<td><b>Attribute(s)</b></td>
+<td width="30%"><b>Exception</b></td>
+<td width="10%"><b>Time (seconds)</b></td>
+<td><b>Instance</b></td>
+</tr>
+<tr>
+<td title='com.petstore.api.tests.pet.DeletePetTest.delete_a_pet_by_providing_a_valid_pet_id()'><b>delete_a_pet_by_providing_a_valid_pet_id</b><br>Test class: com.petstore.api.tests.pet.DeletePetTest</td>
+<td></td>
+<td>1</td>
+<td>com.petstore.api.tests.pet.DeletePetTest@46d59067</td></tr>
+<tr>
+<td title='com.petstore.api.tests.pet.UpdatePetTest.update_status_of_pet_with_other_required_values()'><b>update_status_of_pet_with_other_required_values</b><br>Test class: com.petstore.api.tests.pet.UpdatePetTest</td>
+<td></td>
+<td>1</td>
+<td>com.petstore.api.tests.pet.UpdatePetTest@47caedad</td></tr>
+<tr>
+<td title='com.petstore.api.tests.pet.FindPetByStatus.retrieve_pets_by_available_status()'><b>retrieve_pets_by_available_status</b><br>Test class: com.petstore.api.tests.pet.FindPetByStatus</td>
+<td></td>
+<td>2</td>
+<td>com.petstore.api.tests.pet.FindPetByStatus@d23e042</td></tr>
+<tr>
+<td title='com.petstore.api.tests.pet.AddNewPetTest.add_a_pet_with_required_fields_alone()'><b>add_a_pet_with_required_fields_alone</b><br>Test class: com.petstore.api.tests.pet.AddNewPetTest</td>
+<td></td>
+<td>1</td>
+<td>com.petstore.api.tests.pet.AddNewPetTest@7e990ed7</td></tr>
+<tr>
+<td title='com.petstore.api.tests.pet.UpdatePetTest.update_categoryName_of_pet_with_all_other_valid_values()'><b>update_categoryName_of_pet_with_all_other_valid_values</b><br>Test class: com.petstore.api.tests.pet.UpdatePetTest</td>
+<td></td>
+<td>1</td>
+<td>com.petstore.api.tests.pet.UpdatePetTest@47caedad</td></tr>
+<tr>
+<td title='com.petstore.api.tests.pet.AddNewPetTest.add_a_pet_with_all_valid_values()'><b>add_a_pet_with_all_valid_values</b><br>Test class: com.petstore.api.tests.pet.AddNewPetTest</td>
+<td></td>
+<td>2</td>
+<td>com.petstore.api.tests.pet.AddNewPetTest@7e990ed7</td></tr>
+<tr>
+<td title='com.petstore.api.tests.pet.UpdatePetTest.update_pet_without_id()'><b>update_pet_without_id</b><br>Test class: com.petstore.api.tests.pet.UpdatePetTest</td>
+<td></td>
+<td>1</td>
+<td>com.petstore.api.tests.pet.UpdatePetTest@47caedad</td></tr>
+<tr>
+<td title='com.petstore.api.tests.pet.AddNewPetTest.add_a_pet_with_status_pending()'><b>add_a_pet_with_status_pending</b><br>Test class: com.petstore.api.tests.pet.AddNewPetTest</td>
+<td></td>
+<td>1</td>
+<td>com.petstore.api.tests.pet.AddNewPetTest@7e990ed7</td></tr>
+<tr>
+<td title='com.petstore.api.tests.pet.UpdatePetTest.update_photoUrls_of_pet_with_all_other_valid_values()'><b>update_photoUrls_of_pet_with_all_other_valid_values</b><br>Test class: com.petstore.api.tests.pet.UpdatePetTest</td>
+<td></td>
+<td>1</td>
+<td>com.petstore.api.tests.pet.UpdatePetTest@47caedad</td></tr>
+<tr>
+<td title='com.petstore.api.tests.pet.UpdatePetTest.update_tagName_of_pet_with_all_other_valid_values()'><b>update_tagName_of_pet_with_all_other_valid_values</b><br>Test class: com.petstore.api.tests.pet.UpdatePetTest</td>
+<td></td>
+<td>1</td>
+<td>com.petstore.api.tests.pet.UpdatePetTest@47caedad</td></tr>
+<tr>
+<td title='com.petstore.api.tests.pet.GetPetById.retreive_a_pet_by_id_not_in_system()'><b>retreive_a_pet_by_id_not_in_system</b><br>Test class: com.petstore.api.tests.pet.GetPetById</td>
+<td></td>
+<td>1</td>
+<td>com.petstore.api.tests.pet.GetPetById@7139992f</td></tr>
+<tr>
+<td title='com.petstore.api.tests.pet.ConcurrentPetTest.multiple_delete_request_to_a_single_petid_at_same_time()'><b>multiple_delete_request_to_a_single_petid_at_same_time</b><br>Test class: com.petstore.api.tests.pet.ConcurrentPetTest</td>
+<td></td>
+<td>1</td>
+<td>com.petstore.api.tests.pet.ConcurrentPetTest@2d0399f4</td></tr>
+<tr>
+<td title='com.petstore.api.tests.pet.FindPetByStatus.retrieve_pets_by_sold_status()'><b>retrieve_pets_by_sold_status</b><br>Test class: com.petstore.api.tests.pet.FindPetByStatus</td>
+<td></td>
+<td>1</td>
+<td>com.petstore.api.tests.pet.FindPetByStatus@d23e042</td></tr>
+<tr>
+<td title='com.petstore.api.tests.pet.UpdatePetTest.update_categoryId_of_pet_with_all_other_valid_values()'><b>update_categoryId_of_pet_with_all_other_valid_values</b><br>Test class: com.petstore.api.tests.pet.UpdatePetTest</td>
+<td></td>
+<td>1</td>
+<td>com.petstore.api.tests.pet.UpdatePetTest@47caedad</td></tr>
+<tr>
+<td title='com.petstore.api.tests.pet.GetPetById.retreive_a_pet_by_valid_id()'><b>retreive_a_pet_by_valid_id</b><br>Test class: com.petstore.api.tests.pet.GetPetById</td>
+<td></td>
+<td>1</td>
+<td>com.petstore.api.tests.pet.GetPetById@7139992f</td></tr>
+<tr>
+<td title='com.petstore.api.tests.pet.ConcurrentPetTest.multiple_updates_to_a_single_pet_at_same_time()'><b>multiple_updates_to_a_single_pet_at_same_time</b><br>Test class: com.petstore.api.tests.pet.ConcurrentPetTest</td>
+<td></td>
+<td>1</td>
+<td>com.petstore.api.tests.pet.ConcurrentPetTest@2d0399f4</td></tr>
+<tr>
+<td title='com.petstore.api.tests.pet.UpdatePetTest.update_name_of_pet_with_all_other_valid_values()'><b>update_name_of_pet_with_all_other_valid_values</b><br>Test class: com.petstore.api.tests.pet.UpdatePetTest</td>
+<td></td>
+<td>1</td>
+<td>com.petstore.api.tests.pet.UpdatePetTest@47caedad</td></tr>
+<tr>
+<td title='com.petstore.api.tests.pet.DeletePetTest.delete_a_pet_by_providing_a_invalid_id()'><b>delete_a_pet_by_providing_a_invalid_id</b><br>Test class: com.petstore.api.tests.pet.DeletePetTest</td>
+<td></td>
+<td>1</td>
+<td>com.petstore.api.tests.pet.DeletePetTest@46d59067</td></tr>
+<tr>
+<td title='com.petstore.api.tests.pet.FindPetByStatus.retrieve_pets_by_pending_status()'><b>retrieve_pets_by_pending_status</b><br>Test class: com.petstore.api.tests.pet.FindPetByStatus</td>
+<td></td>
+<td>1</td>
+<td>com.petstore.api.tests.pet.FindPetByStatus@d23e042</td></tr>
+<tr>
+<td title='com.petstore.api.tests.pet.AddNewPetTest.add_a_pet_with_status_sold()'><b>add_a_pet_with_status_sold</b><br>Test class: com.petstore.api.tests.pet.AddNewPetTest</td>
+<td></td>
+<td>1</td>
+<td>com.petstore.api.tests.pet.AddNewPetTest@7e990ed7</td></tr>
+<tr>
+<td title='com.petstore.api.tests.pet.AddNewPetTest.add_a_pet_with_multiple_photoUrls()'><b>add_a_pet_with_multiple_photoUrls</b><br>Test class: com.petstore.api.tests.pet.AddNewPetTest</td>
+<td></td>
+<td>1</td>
+<td>com.petstore.api.tests.pet.AddNewPetTest@7e990ed7</td></tr>
+<tr>
+<td title='com.petstore.api.tests.pet.UpdatePetTest.update_tagId_of_pet_with_all_other_valid_values()'><b>update_tagId_of_pet_with_all_other_valid_values</b><br>Test class: com.petstore.api.tests.pet.UpdatePetTest</td>
+<td></td>
+<td>1</td>
+<td>com.petstore.api.tests.pet.UpdatePetTest@47caedad</td></tr>
+<tr>
+<td title='com.petstore.api.tests.pet.UpdatePetTest.update_id_of_pet_with_all_other_valid_values()'><b>update_id_of_pet_with_all_other_valid_values</b><br>Test class: com.petstore.api.tests.pet.UpdatePetTest</td>
+<td></td>
+<td>1</td>
+<td>com.petstore.api.tests.pet.UpdatePetTest@47caedad</td></tr>
+<tr>
+<td title='com.petstore.api.tests.pet.GetPetById.get_pet_by_id_without_authentication()'><b>get_pet_by_id_without_authentication</b><br>Test class: com.petstore.api.tests.pet.GetPetById</td>
+<td></td>
+<td>3</td>
+<td>com.petstore.api.tests.pet.GetPetById@7139992f</td></tr>
+</table><p>
+</body>
+</html>

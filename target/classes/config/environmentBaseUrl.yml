@@ -1,0 +1,4 @@
+staging:
+  baseUrl: https://petstore.swagger.io/v2
+prod:
+  baseUrl: https://petstore.swagger.io/v2

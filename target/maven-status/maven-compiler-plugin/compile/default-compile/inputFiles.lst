@@ -1,0 +1,9 @@
+D:\Automation\api\src\main\java\com\petstore\api\core\clients\PetApi.java
+D:\Automation\api\src\main\java\com\petstore\api\core\config\ApiCredentialsLoader.java
+D:\Automation\api\src\main\java\com\petstore\api\core\config\EndpointsResolver.java
+D:\Automation\api\src\main\java\com\petstore\api\core\config\EnvBaseUrlLoader.java
+D:\Automation\api\src\main\java\com\petstore\api\core\config\EnvFileLoader.java
+D:\Automation\api\src\main\java\com\petstore\api\core\http\BaseApiClient.java
+D:\Automation\api\src\main\java\com\petstore\api\core\http\RequestSpecFactory.java
+D:\Automation\api\src\main\java\com\petstore\api\core\model\ApiError.java
+D:\Automation\api\src\main\java\com\petstore\api\core\model\Pet.java

@@ -1,0 +1,12 @@
+public:
+  pet:
+    createPet:
+      url: /pet
+    getPet:
+      url: /pet/{petId}
+    getPetByStatus:
+      url: /pet/findByStatus
+    updatePet:
+      url: /pet
+    deletePet:
+      url: /pet/{petId}
